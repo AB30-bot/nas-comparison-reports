@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="description" content="Synology vs TerraMaster — a clear, in-depth comparison of the two NAS brands. Philosophies, specs, software, and exactly when to pick each one." />
+<title>Synology vs TerraMaster — Which NAS Brand Should You Choose?</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=Inter:wght@400;500;600;700;800&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<div class="grain" aria-hidden="true"></div>
+<div class="cursor-glow" aria-hidden="true"></div>
+<div class="progress" id="progress" aria-hidden="true"></div>
+
+<!-- ============ NAV ============ -->
+<header class="nav" id="nav">
+  <div class="nav-inner">
+    <a href="#top" class="brand">NAS<span>·Compare</span></a>
+    <nav class="nav-links" aria-label="Primary">
+      <a href="#philosophy">Philosophy</a>
+      <a href="#scoreboard">Head-to-head</a>
+      <a href="#specs">Specs</a>
+      <a href="#pick">When to pick</a>
+      <a href="#quiz">Find your match</a>
+    </nav>
+    <a href="#quiz" class="nav-cta">Find your match</a>
+  </div>
+</header>
+
+<main id="top">
+
+<!-- ============ HERO ============ -->
+<section class="hero" id="hero">
+  <div class="hero-aura syn" aria-hidden="true"></div>
+  <div class="hero-aura terra" aria-hidden="true"></div>
+  <div class="hero-seam" aria-hidden="true"></div>
+  <div class="hero-inner">
+    <span class="eyebrow reveal">⚡ THE 2026 NAS BRAND SHOWDOWN</span>
+    <h1 class="hero-h1">
+      <span class="word syn reveal">SYNOLOGY</span>
+      <span class="vs reveal">vs</span>
+      <span class="word terra reveal">TERRAMASTER</span>
+    </h1>
+    <p class="hero-lead reveal">
+      Two brands, two very different bets. One sells polished software you settle into for a decade.
+      The other sells powerful hardware for a lot less money. Here is how they really compare —
+      and exactly when to choose each.
+    </p>
+    <div class="hero-chips reveal">
+      <span class="chip-brand syn">Synology · software-first</span>
+      <span class="chip-brand terra">TerraMaster · hardware-first</span>
+    </div>
+    <a href="#philosophy" class="hero-scroll reveal" aria-label="Start reading">
+      <span>Start the comparison</span>
+      <span class="arrow"></span>
+    </a>
+  </div>
+</section>
+
+<!-- ============ MARQUEE ============ -->
+<div class="marquee" aria-hidden="true">
+  <div class="marquee-track">
+    <span>DSM 7.3</span><i class="md syn"></i><span>ACTIVE BACKUP</span><i class="md syn"></i><span>POLISHED SOFTWARE</span><i class="md syn"></i><span>SYNOLOGY PHOTOS</span><i class="md syn"></i><span>9-YEAR SUPPORT</span><i class="md syn"></i>
+    <span>TOS 6</span><i class="md terra"></i><span>DDR5</span><i class="md terra"></i><span>10GbE</span><i class="md terra"></i><span>OPEN DRIVES</span><i class="md terra"></i><span>RAW VALUE</span><i class="md terra"></i>
+    <span>DSM 7.3</span><i class="md syn"></i><span>ACTIVE BACKUP</span><i class="md syn"></i><span>POLISHED SOFTWARE</span><i class="md syn"></i><span>SYNOLOGY PHOTOS</span><i class="md syn"></i><span>9-YEAR SUPPORT</span><i class="md syn"></i>
+    <span>TOS 6</span><i class="md terra"></i><span>DDR5</span><i class="md terra"></i><span>10GbE</span><i class="md terra"></i><span>OPEN DRIVES</span><i class="md terra"></i><span>RAW VALUE</span><i class="md terra"></i>
+  </div>
+</div>
+
+<!-- ============ PHILOSOPHY ============ -->
+<section class="section" id="philosophy">
+  <div class="sec-intro reveal">
+    <span class="kicker">01 — The big idea</span>
+    <h2 class="sec-h2">Two different philosophies</h2>
+    <p class="sec-sub">Before any spec sheet, understand what each brand is actually selling. That single difference explains almost every choice they make.</p>
+  </div>
+
+  <div class="phil-grid">
+    <article class="phil-card syn reveal glassborder">
+      <div class="phil-top">
+        <span class="phil-logo">Synology</span>
+        <span class="phil-tag">The ecosystem</span>
+      </div>
+      <p class="phil-quote">"Buy into a tightly built system, and let it just work for years."</p>
+      <p class="phil-body">Synology designs its hardware, firmware, and its DiskStation Manager (DSM) software to work as one. You pay more for the box, but you get the most refined experience in the category — plus free, genuinely powerful apps and a support life that can stretch past a decade. The trade-off is control: in recent years Synology has pushed buyers toward its own branded drives and parts.</p>
+      <ul class="phil-list">
+        <li>Best-in-class software (DSM 7.3)</li>
+        <li>Free pro apps: Active Backup, Photos, Surveillance</li>
+        <li>A decade-plus of updates + security support</li>
+        <li>Premium price for modest hardware</li>
+      </ul>
+    </article>
+
+    <div class="phil-vs reveal"><span>vs</span></div>
+
+    <article class="phil-card terra reveal glassborder">
+      <div class="phil-top">
+        <span class="phil-logo">TerraMaster</span>
+        <span class="phil-tag">The value play</span>
+      </div>
+      <p class="phil-quote">"Get flagship hardware for far less, and stay free to tinker."</p>
+      <p class="phil-body">TerraMaster is the price-aggressive challenger. For the same money you get faster Intel chips, more memory, DDR5, NVMe slots, and 10GbE networking. It keeps things open: use any drive you like, or even wipe its TOS software and run TrueNAS without voiding your warranty. The catch is software maturity — TOS is improving fast, but it is younger and less polished than DSM.</p>
+      <ul class="phil-list">
+        <li>Far more hardware per dollar</li>
+        <li>Open drives + DDR5, NVMe, 10GbE options</li>
+        <li>TOS 6 free, no feature paywalls (TOS 7 in beta)</li>
+        <li>Software and ecosystem still catching up</li>
+      </ul>
+    </article>
+  </div>
+</section>
+
+<!-- ============ SCOREBOARD / HEAD-TO-HEAD ============ -->
+<section class="section bg-soft" id="scoreboard">
+  <div class="sec-intro reveal">
+    <span class="kicker">02 — Head-to-head</span>
+    <h2 class="sec-h2">Where each brand wins</h2>
+    <p class="sec-sub">Twelve areas that matter to real buyers. Neither brand sweeps the board — that is the whole point.</p>
+  </div>
+
+  <div class="score reveal">
+    <div class="score-side syn">
+      <span class="score-name">Synology</span>
+      <span class="score-num" id="scoreSyn">0</span>
+      <span class="score-cap">areas led</span>
+    </div>
+    <div class="score-mid">—</div>
+    <div class="score-side terra">
+      <span class="score-name">TerraMaster</span>
+      <span class="score-num" id="scoreTerra">0</span>
+      <span class="score-cap">areas led</span>
+    </div>
+  </div>
+
+  <div class="tug reveal" id="tug">
+    <div class="tug-fill syn" id="tugSyn"></div>
+    <div class="tug-fill terra" id="tugTerra"></div>
+    <div class="tug-knot"></div>
+  </div>
+
+  <div class="h2h" id="h2h"><!-- rows injected by JS --></div>
+  <p class="h2h-note reveal">An "edge" means a clear advantage for most buyers, not a knockout. Many areas are close.</p>
+</section>
+
+<!-- ============ SPECS EXPLORER ============ -->
+<section class="section" id="specs">
+  <div class="sec-intro reveal">
+    <span class="kicker">03 — The hardware</span>
+    <h2 class="sec-h2">Specs, tier by tier</h2>
+    <p class="sec-sub">Pick a price tier to put comparable models head-to-head. Prices are approximate US street prices for the diskless unit.</p>
+  </div>
+
+  <div class="tier-tabs reveal" id="tierTabs">
+    <button class="tier-tab active" data-tier="budget">Budget</button>
+    <button class="tier-tab" data-tier="mainstream">Mainstream</button>
+    <button class="tier-tab" data-tier="prosumer">Prosumer</button>
+    <button class="tier-tab" data-tier="power">Power / 10GbE</button>
+  </div>
+
+  <div class="spec-pair" id="specPair"><!-- injected by JS --></div>
+</section>
+
+<!-- ============ WHEN TO PICK ============ -->
+<section class="section bg-soft" id="pick">
+  <div class="sec-intro reveal">
+    <span class="kicker">04 — The decision</span>
+    <h2 class="sec-h2">When to pick which</h2>
+    <p class="sec-sub">Tap a scenario to see which brand fits best and why.</p>
+  </div>
+
+  <div class="scenario-wrap reveal">
+    <div class="scenario-list" id="scenarioList"><!-- injected by JS --></div>
+    <div class="scenario-detail" id="scenarioDetail">
+      <div class="sd-badge" id="sdBadge">Choose a scenario</div>
+      <h3 class="sd-case" id="sdCase">Who is this NAS for?</h3>
+      <p class="sd-reason" id="sdReason">Pick any situation on the left and we'll tell you which brand makes more sense — and the reason behind it.</p>
+    </div>
+  </div>
+
+  <div class="pickif-grid">
+    <article class="pickif syn reveal">
+      <h3>Pick <strong>Synology</strong> if…</h3>
+      <ul id="pickSyn"></ul>
+    </article>
+    <article class="pickif terra reveal">
+      <h3>Pick <strong>TerraMaster</strong> if…</h3>
+      <ul id="pickTerra"></ul>
+    </article>
+  </div>
+</section>
+
+<!-- ============ SOFTWARE ============ -->
+<section class="section" id="software">
+  <div class="sec-intro reveal">
+    <span class="kicker">05 — The software gap</span>
+    <h2 class="sec-h2">DSM vs TOS</h2>
+    <p class="sec-sub">Software is the deepest difference between these brands — and the main reason Synology can charge more.</p>
+  </div>
+
+  <div class="soft-grid">
+    <article class="soft-card syn reveal">
+      <h3>DiskStation Manager</h3>
+      <p class="soft-ver">DSM 7.3 · the benchmark</p>
+      <p>DSM is widely seen as the best NAS operating system: a clean, desktop-like interface with more than a hundred polished first-party apps. Its standout is <strong>Active Backup for Business</strong>, a license-free tool that backs up PCs, servers, virtual machines, and even Microsoft 365 or Google Workspace. Pair that with mature photo management, snapshots, and the longest support life in the category.</p>
+      <div class="soft-tags"><span>Most polished</span><span>Best backup tools</span><span>Decade+ support</span></div>
+    </article>
+    <article class="soft-card terra reveal">
+      <h3>TerraMaster OS</h3>
+      <p class="soft-ver">TOS 6 · catching up fast</p>
+      <p>TOS 6 closed much of the gap: a modern Linux 6.1 core, a customizable dashboard, a tabbed file manager, dark mode, flexible TRAID storage, and stronger anti-ransomware security. It handles the essentials well — files, backup, sync, Docker, and media. Where it still trails is depth: a smaller app library, rougher mobile apps, and no equal to Synology's business backup suite. <strong>TOS 7</strong> is already in public beta.</p>
+      <div class="soft-tags"><span>Modern + free</span><span>Open + flexible</span><span>Leaner ecosystem</span></div>
+    </article>
+  </div>
+</section>
+
+<!-- ============ QUIZ / RECOMMENDER ============ -->
+<section class="section bg-dark" id="quiz">
+  <div class="sec-intro reveal">
+    <span class="kicker light">06 — Find your match</span>
+    <h2 class="sec-h2 light">What matters most to you?</h2>
+    <p class="sec-sub light">Tap everything that applies. We'll tilt the needle toward the brand that fits.</p>
+  </div>
+
+  <div class="quiz reveal">
+    <div class="quiz-options" id="quizOptions"><!-- injected by JS --></div>
+    <div class="quiz-result">
+      <div class="needle-wrap">
+        <div class="needle-track">
+          <span class="needle-end syn">Synology</span>
+          <div class="needle-bar"><div class="needle-fill" id="needleFill"></div><div class="needle-dot" id="needleDot"></div></div>
+          <span class="needle-end terra">TerraMaster</span>
+        </div>
+      </div>
+      <p class="quiz-verdict" id="quizVerdict">Select what you care about to see your recommendation.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ GLOSSARY ============ -->
+<section class="section" id="glossary">
+  <div class="sec-intro reveal">
+    <span class="kicker">07 — Plain English</span>
+    <h2 class="sec-h2">NAS terms, decoded</h2>
+    <p class="sec-sub">New to all this? These are the only words you really need to follow the comparison.</p>
+  </div>
+  <div class="accordion" id="glossary-acc"><!-- injected by JS --></div>
+</section>
+
+<!-- ============ FAQ ============ -->
+<section class="section bg-soft" id="faq">
+  <div class="sec-intro reveal">
+    <span class="kicker">08 — Questions</span>
+    <h2 class="sec-h2">Buyer FAQ</h2>
+    <p class="sec-sub">The questions people actually ask when choosing between these two brands.</p>
+  </div>
+  <div class="accordion" id="faq-acc"><!-- injected by JS --></div>
+</section>
+
+<!-- ============ VERDICT ============ -->
+<section class="section" id="verdict">
+  <div class="sec-intro reveal center">
+    <span class="kicker">09 — The verdict</span>
+    <h2 class="sec-h2">So, which should you buy?</h2>
+  </div>
+
+  <div class="verdict-grid">
+    <article class="verdict-card syn reveal glassborder">
+      <span class="vc-tag">Choose Synology for</span>
+      <h3>Peace of mind</h3>
+      <p>If you want the smoothest software, the best free backup tools, and a system you can set up once and trust for years, Synology earns its premium. It's the safe pick for beginners, photographers, and small businesses.</p>
+    </article>
+    <article class="verdict-card terra reveal glassborder">
+      <span class="vc-tag alt">Choose TerraMaster for</span>
+      <h3>Power and value</h3>
+      <p>If you want the most performance per dollar — stronger chips, more memory, 10GbE, open drives — and you're comfortable with software that's a little less polished, TerraMaster is the smarter spend, especially for media servers and tinkerers.</p>
+    </article>
+  </div>
+
+  <div class="bottomline reveal">
+    <p class="bl-serif">It isn't a fight between good and bad.</p>
+    <p>It's a choice between <strong>polish</strong> and <strong>power for your money</strong>. Decide which one you'll value at 9 p.m. on a Tuesday when you just want your files to be there — and buy that one.</p>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer">
+  <div class="footer-inner">
+    <p class="foot-title">Synology vs TerraMaster — NAS Brand Comparison</p>
+    <p class="foot-by">Researched, written &amp; designed by Adam · 2026</p>
+    <details class="foot-sources">
+      <summary>Sources &amp; references</summary>
+      <div class="src-cols">
+        <div>
+          <h4>Synology &amp; software</h4>
+          <ul>
+            <li><a href="https://www.synology.com/en-us/dsm" target="_blank" rel="noopener">Synology — DSM</a></li>
+            <li><a href="https://www.tomshardware.com/pc-components/nas/synology-walks-back-controversial-compatibility-policy-for-2025-nas-units-third-party-hdd-and-ssd-support-returns-with-diskstation-manager-7-3-update" target="_blank" rel="noopener">Tom's Hardware — DSM 7.3 drive policy reversal</a></li>
+            <li><a href="https://nascompares.com/guide/synology-vs-terramaster-in-2025/" target="_blank" rel="noopener">NAS Compares — Synology vs TerraMaster</a></li>
+            <li><a href="https://www.xda-developers.com/synology-nas-hardware-pricing-value-problem/" target="_blank" rel="noopener">XDA — Synology hardware value</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>TerraMaster &amp; specs</h4>
+          <ul>
+            <li><a href="https://www.terra-master.com/blogs/news/terramaster-tos-6" target="_blank" rel="noopener">TerraMaster — TOS 6</a></li>
+            <li><a href="https://www.neowin.net/reviews/terramaster-f4-424-pro-review-its-the-most-powerful-media-class-4-bay-nas-on-the-market/" target="_blank" rel="noopener">Neowin — F4-424 Pro review</a></li>
+            <li><a href="https://www.techradar.com/pro/terramaster-f4-424-max-nas-review" target="_blank" rel="noopener">TechRadar — F4-424 Max review</a></li>
+            <li><a href="https://nascompares.com/2025/06/18/synology-vs-terramaster-nas-which-should-you-buy/" target="_blank" rel="noopener">NAS Compares — which should you buy</a></li>
+          </ul>
+        </div>
+      </div>
+    </details>
+    <p class="foot-disc">Figures reflect manufacturer specifications and independent reviews available at the time of writing (2026). Real-world results vary with drives, network, and configuration.</p>
+  </div>
+</footer>
+
+<a href="#top" class="totop" id="totop" aria-label="Back to top">↑</a>
+
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="description" content="A bold, detailed head-to-head report comparing the Synology DS225+ and the TerraMaster F2-212 NAS — specs, performance, software, setup guides and full datasheets." />
+<title>DS225+ vs F2-212 — The NAS Showdown Report</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Sora:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<!-- Animated background layers -->
+<div class="bg-mesh" aria-hidden="true"></div>
+<div class="bg-grid" aria-hidden="true"></div>
+<div class="cursor-glow" aria-hidden="true"></div>
+
+<!-- Scroll progress bar -->
+<div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+<!-- Side dot navigation -->
+<nav class="dot-nav" id="dotNav" aria-label="Section navigation">
+  <a href="#hero" class="dot" data-label="Top"></a>
+  <a href="#glance" class="dot" data-label="At a glance"></a>
+  <a href="#contenders" class="dot" data-label="The contenders"></a>
+  <a href="#specs" class="dot" data-label="Spec table"></a>
+  <a href="#bench" class="dot" data-label="Performance"></a>
+  <a href="#radar" class="dot" data-label="Profiles"></a>
+  <a href="#deep" class="dot" data-label="Deep dive"></a>
+  <a href="#guides" class="dot" data-label="Setup guides"></a>
+  <a href="#sheets" class="dot" data-label="Datasheets"></a>
+  <a href="#picker" class="dot" data-label="Recommender"></a>
+  <a href="#verdict" class="dot" data-label="Verdict"></a>
+</nav>
+
+<!-- ============ HERO ============ -->
+<header class="hero" id="hero">
+  <div class="hero-tag reveal">NAS COMPARISON REPORT · 2026</div>
+  <h1 class="hero-title">
+    <span class="line"><span class="grad-syn">SYNOLOGY</span> <span class="vs-mini">DS225+</span></span>
+    <span class="line clash">VS</span>
+    <span class="line"><span class="grad-terra">TERRAMASTER</span> <span class="vs-mini">F2-212</span></span>
+  </h1>
+  <p class="hero-sub reveal">
+    Two compact, two-bay network drives. One costs nearly double the other.
+    This report breaks down every meaningful difference — hardware, speed, software,
+    setup and value — so you can pick the right box with confidence.
+  </p>
+  <div class="hero-meta reveal">
+    <span>By Adam</span><span class="sep">•</span><span>Reading time ~9 min</span><span class="sep">•</span><span>Fully sourced</span>
+  </div>
+  <a href="#glance" class="scroll-cue" aria-label="Scroll down">
+    <span>Scroll the showdown</span>
+    <span class="chev"></span>
+  </a>
+</header>
+
+<main>
+
+<!-- ============ AT A GLANCE ============ -->
+<section class="section" id="glance">
+  <div class="sec-head reveal">
+    <span class="sec-index">01</span>
+    <h2 class="sec-title">At a glance</h2>
+    <p class="sec-lead">The thirty-second version, before we dig into the details.</p>
+  </div>
+
+  <div class="glance-grid">
+    <article class="glance-card syn reveal">
+      <div class="glance-badge">SYNOLOGY</div>
+      <h3>DS225+</h3>
+      <p class="glance-role">The premium all-rounder</p>
+      <ul class="glance-points">
+        <li><strong>Intel x86 brain</strong> with true hardware video transcoding</li>
+        <li><strong>2.5 Gigabit</strong> networking built in</li>
+        <li><strong>DSM</strong> — the most polished NAS software around</li>
+        <li>Pays for power: about <strong>$340</strong></li>
+      </ul>
+      <div class="glance-stat"><span class="num" data-count="282" data-suffix=" MB/s">0</span><span class="lbl">peak read speed</span></div>
+    </article>
+
+    <div class="glance-vs reveal" aria-hidden="true"><span>VS</span></div>
+
+    <article class="glance-card terra reveal">
+      <div class="glance-badge">TERRAMASTER</div>
+      <h3>F2-212</h3>
+      <p class="glance-role">The budget champion</p>
+      <ul class="glance-points">
+        <li><strong>Quiet, low-power ARM</strong> chip that sips electricity</li>
+        <li>Handles <strong>file storage and backups</strong> with ease</li>
+        <li><strong>TOS</strong> software keeps improving with each release</li>
+        <li>Half the cost: roughly <strong>$170</strong></li>
+      </ul>
+      <div class="glance-stat"><span class="num" data-count="170" data-prefix="$">0</span><span class="lbl">typical street price</span></div>
+    </article>
+  </div>
+</section>
+
+<!-- ============ THE CONTENDERS ============ -->
+<section class="section" id="contenders">
+  <div class="sec-head reveal">
+    <span class="sec-index">02</span>
+    <h2 class="sec-title">Meet the contenders</h2>
+    <p class="sec-lead">A NAS — Network Attached Storage — is a small computer whose only job is to hold your files and share them across your home or office. Both of these are two-bay models, meaning they take two hard drives.</p>
+  </div>
+
+  <div class="contender-row">
+    <article class="contender reveal" data-tilt>
+      <div class="contender-glow syn-glow"></div>
+      <div class="contender-chip">SYNOLOGY · 2025</div>
+      <h3 class="contender-name grad-syn">DS225+</h3>
+      <p class="contender-desc">Synology is the brand most people picture when they think "home NAS." The DS225+ is the 2025 refresh of its popular Plus line. It leans on an Intel processor, so it behaves like a tiny, capable PC: it can run virtual machines, transcode video on the fly, and host dozens of apps without breaking a sweat.</p>
+      <div class="contender-tags">
+        <span>Intel Celeron J4125</span><span>2 GB → 6 GB RAM</span><span>2.5GbE</span><span>DSM 7.3</span>
+      </div>
+    </article>
+
+    <article class="contender reveal" data-tilt>
+      <div class="contender-glow terra-glow"></div>
+      <div class="contender-chip">TERRAMASTER · 2024</div>
+      <h3 class="contender-name grad-terra">F2-212</h3>
+      <p class="contender-desc">TerraMaster is the value-focused challenger. The F2-212 uses an energy-sipping ARM chip — the same family found in phones and tablets. It is built to do the essentials brilliantly: store files, back up your devices, and stream media around the house, all while staying quiet and cheap to run.</p>
+      <div class="contender-tags">
+        <span>Realtek RTD1619B</span><span>1 GB RAM (fixed)</span><span>1GbE</span><span>TOS 5.1</span>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- ============ SPEC TABLE ============ -->
+<section class="section" id="specs">
+  <div class="sec-head reveal">
+    <span class="sec-index">03</span>
+    <h2 class="sec-title">Specifications, side by side</h2>
+    <p class="sec-lead">Filter by category to focus on what matters to you. Green highlights mark the stronger figure in each row.</p>
+  </div>
+
+  <div class="spec-filter reveal" id="specFilter">
+    <button class="chip active" data-cat="all">Everything</button>
+    <button class="chip" data-cat="core">Core hardware</button>
+    <button class="chip" data-cat="storage">Storage</button>
+    <button class="chip" data-cat="network">Network &amp; ports</button>
+    <button class="chip" data-cat="phys">Physical &amp; power</button>
+  </div>
+
+  <div class="spec-table reveal" id="specTable">
+    <div class="spec-row spec-header">
+      <div class="spec-feature">Feature</div>
+      <div class="spec-syn">Synology DS225+</div>
+      <div class="spec-terra">TerraMaster F2-212</div>
+    </div>
+    <!-- rows injected by JS for clean win-highlighting -->
+  </div>
+</section>
+
+<!-- ============ BENCHMARKS ============ -->
+<section class="section" id="bench">
+  <div class="sec-head reveal">
+    <span class="sec-index">04</span>
+    <h2 class="sec-title">Performance, measured</h2>
+    <p class="sec-lead">Numbers tell the clearest story. Bars fill as you scroll — longer is better, except where noted.</p>
+  </div>
+
+  <div class="bench-list" id="benchList">
+    <!-- bars injected by JS -->
+  </div>
+  <p class="bench-note reveal">Speeds reflect each maker's published figures and independent reviews. The F2-212 is held back by its single 1-Gigabit port; add a 2.5GbE USB adapter and it climbs higher, but it still cannot match the Synology's Intel core.</p>
+</section>
+
+<!-- ============ RADAR PROFILES ============ -->
+<section class="section" id="radar">
+  <div class="sec-head reveal">
+    <span class="sec-index">05</span>
+    <h2 class="sec-title">Strength profiles</h2>
+    <p class="sec-lead">No single device wins everything. This shape shows where each one pulls ahead. Toggle a layer to compare.</p>
+  </div>
+
+  <div class="radar-wrap reveal">
+    <div class="radar-canvas">
+      <svg id="radarSvg" viewBox="0 0 460 460" role="img" aria-label="Radar chart comparing the two NAS units across six categories"></svg>
+    </div>
+    <div class="radar-legend">
+      <button class="legend-item syn active" data-layer="syn"><span class="swatch"></span>Synology DS225+</button>
+      <button class="legend-item terra active" data-layer="terra"><span class="swatch"></span>TerraMaster F2-212</button>
+      <ul class="radar-read">
+        <li><strong>Synology</strong> dominates raw power, media handling and software.</li>
+        <li><strong>TerraMaster</strong> answers back on price and electricity use.</li>
+        <li>The gap is widest on <strong>software</strong> and narrowest on <strong>everyday file storage</strong>.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ============ DEEP DIVE ============ -->
+<section class="section" id="deep">
+  <div class="sec-head reveal">
+    <span class="sec-index">06</span>
+    <h2 class="sec-title">The deep dive</h2>
+    <p class="sec-lead">Six areas that decide which box belongs on your shelf.</p>
+  </div>
+
+  <div class="deep-grid">
+    <article class="deep-card reveal">
+      <div class="deep-num">A</div>
+      <h3>The processor: x86 versus ARM</h3>
+      <p>This is the heart of the difference. The Synology's Intel chip is a full desktop-style processor. It can transcode video — rewriting a movie on the fly so any phone or TV can play it — and run heavier apps like virtual machines. The TerraMaster's ARM chip is efficient and quiet, but it works more like a smartphone processor: superb for storing and serving files, weaker when you ask it to crunch demanding tasks such as live Plex transcoding.</p>
+    </article>
+
+    <article class="deep-card reveal">
+      <div class="deep-num">B</div>
+      <h3>Memory headroom</h3>
+      <p>The DS225+ ships with 2 GB of RAM and lets you climb to 6 GB by adding a stick. That extra headroom keeps many apps, users and downloads running smoothly at once. The F2-212 has 1 GB soldered in place, with no way to upgrade. For a handful of users and simple backups it is fine, but it fills up quickly if you pile on services.</p>
+    </article>
+
+    <article class="deep-card reveal">
+      <div class="deep-num">C</div>
+      <h3>Software: DSM versus TOS</h3>
+      <p>Synology's DSM is widely seen as the gold standard — clean, stable, and packed with first-party apps for photos, files, backups and surveillance. TerraMaster's TOS has matured a lot and covers the essentials well, but its app library is smaller (around 42 official apps) and the experience is less refined. If you value polish and a large ecosystem, Synology leads here.</p>
+    </article>
+
+    <article class="deep-card reveal">
+      <div class="deep-num">D</div>
+      <h3>Networking and speed</h3>
+      <p>The Synology includes a 2.5-Gigabit port, so on a modern network it reaches roughly 282 MB/s reads — fast enough to feel like a local drive. The TerraMaster ships with a single 1-Gigabit port, which caps real-world transfers near 110 MB/s. You can bolt on a 2.5GbE USB adapter to close the gap, but that is an extra purchase and a small compromise.</p>
+    </article>
+
+    <article class="deep-card reveal">
+      <div class="deep-num">E</div>
+      <h3>Power, heat and noise</h3>
+      <p>Here the budget box bites back. The F2-212 draws about 10.4 W at idle, while the Synology sits a touch higher in active use. Both are quiet desktop units with temperature-controlled fans. If your NAS runs 24/7, the TerraMaster's lower draw can shave a little off your yearly electricity bill — a real, if modest, advantage.</p>
+    </article>
+
+    <article class="deep-card reveal">
+      <div class="deep-num">F</div>
+      <h3>The drive-compatibility story</h3>
+      <p>Early in 2025, Synology tightened its rules so that some new models worked best only with Synology-branded drives — a move that frustrated many buyers. After public pushback, the DSM 7.3 update (October 2025) restored support for third-party SATA drives. It is worth knowing this history: TerraMaster has always let you use any standard drive, which keeps your options open and costs down.</p>
+    </article>
+  </div>
+</section>
+
+<!-- ============ SETUP GUIDES ============ -->
+<section class="section" id="guides">
+  <div class="sec-head reveal">
+    <span class="sec-index">07</span>
+    <h2 class="sec-title">Setup guides</h2>
+    <p class="sec-lead">First-time setup is similar on both. Pick a tab to follow the steps for that unit.</p>
+  </div>
+
+  <div class="guide-tabs reveal">
+    <button class="guide-tab active" data-guide="syn">Synology DS225+</button>
+    <button class="guide-tab" data-guide="terra">TerraMaster F2-212</button>
+  </div>
+
+  <div class="guide-panel reveal" id="guideSyn">
+    <ol class="steps">
+      <li><span class="step-n">1</span><div><h4>Fit the drives</h4><p>Slide one or two SATA drives into the tool-less trays and click them home. Two drives in RAID 1 keep a full copy on each, so your files survive a single drive failure.</p></div></li>
+      <li><span class="step-n">2</span><div><h4>Connect and power on</h4><p>Plug in the Ethernet cable and the power adapter. Wait for the front light to glow a steady blue.</p></div></li>
+      <li><span class="step-n">3</span><div><h4>Find it on the network</h4><p>On any computer on the same network, open a browser and go to <code>find.synology.com</code>. The wizard locates your NAS automatically.</p></div></li>
+      <li><span class="step-n">4</span><div><h4>Install DSM</h4><p>Follow the prompts to install the latest DSM operating system and create your administrator account. Choose a strong password.</p></div></li>
+      <li><span class="step-n">5</span><div><h4>Set up storage and apps</h4><p>Create a Storage Pool and Volume, then open Package Center to add Synology Photos, Drive, or Plex. Enable scheduled backups and you are done.</p></div></li>
+    </ol>
+  </div>
+
+  <div class="guide-panel hidden" id="guideTerra">
+    <ol class="steps">
+      <li><span class="step-n">1</span><div><h4>Install the drives</h4><p>Open the trays, seat your two SATA drives, and secure them. Standard drives from any brand work — no lock-in.</p></div></li>
+      <li><span class="step-n">2</span><div><h4>Cable it up</h4><p>Connect Ethernet to your router and attach the power supply. Switch it on and wait for the status light to settle.</p></div></li>
+      <li><span class="step-n">3</span><div><h4>Locate the NAS</h4><p>Install the free <strong>TNAS PC</strong> tool (or visit <code>tnas.local</code>) to discover the device and open its web dashboard.</p></div></li>
+      <li><span class="step-n">4</span><div><h4>Install TOS</h4><p>The setup wizard downloads and installs the TOS operating system, then asks you to create your admin login.</p></div></li>
+      <li><span class="step-n">5</span><div><h4>Build your storage</h4><p>Choose a RAID type (TRAID is the flexible, beginner-friendly option), create shared folders, and install apps from the App Center. Turn on automatic backups to finish.</p></div></li>
+    </ol>
+  </div>
+</section>
+
+<!-- ============ DATASHEETS ============ -->
+<section class="section" id="sheets">
+  <div class="sec-head reveal">
+    <span class="sec-index">08</span>
+    <h2 class="sec-title">Full datasheets</h2>
+    <p class="sec-lead">Every published figure, gathered in one place for the record.</p>
+  </div>
+
+  <div class="sheet-grid">
+    <article class="datasheet reveal syn">
+      <header class="sheet-head"><span class="sheet-brand">SYNOLOGY</span><h3>DS225+</h3></header>
+      <dl>
+        <div><dt>Released</dt><dd>2025</dd></div>
+        <div><dt>CPU</dt><dd>Intel Celeron J4125, 4-core</dd></div>
+        <div><dt>CPU speed</dt><dd>2.0 GHz base / 2.7 GHz burst</dd></div>
+        <div><dt>Architecture</dt><dd>x86-64</dd></div>
+        <div><dt>Memory</dt><dd>2 GB DDR4 (1 slot, up to 6 GB)</dd></div>
+        <div><dt>Drive bays</dt><dd>2 × 3.5" / 2.5" SATA</dd></div>
+        <div><dt>Max raw capacity</dt><dd>~40 TB (108 TB single volume)</dd></div>
+        <div><dt>RAID</dt><dd>SHR, Basic, JBOD, RAID 0, RAID 1</dd></div>
+        <div><dt>File systems</dt><dd>Btrfs, ext4</dd></div>
+        <div><dt>Network</dt><dd>1 × 2.5GbE + 1 × 1GbE</dd></div>
+        <div><dt>USB</dt><dd>2 × USB 3.2 Gen 1</dd></div>
+        <div><dt>Read / write</dt><dd>282 / 217 MB/s</dd></div>
+        <div><dt>Hardware transcoding</dt><dd>Yes (Intel QuickSync)</dd></div>
+        <div><dt>Dimensions</dt><dd>165 × 108 × 232 mm</dd></div>
+        <div><dt>Weight</dt><dd>1.3 kg</dd></div>
+        <div><dt>Noise</dt><dd>19.6 dB(A)</dd></div>
+        <div><dt>Power</dt><dd>16.98 W access / 6.08 W idle</dd></div>
+        <div><dt>Warranty</dt><dd>3 years (extendable to 5)</dd></div>
+        <div><dt>Price</dt><dd>~$340</dd></div>
+      </dl>
+    </article>
+
+    <article class="datasheet reveal terra">
+      <header class="sheet-head"><span class="sheet-brand">TERRAMASTER</span><h3>F2-212</h3></header>
+      <dl>
+        <div><dt>Released</dt><dd>2024</dd></div>
+        <div><dt>CPU</dt><dd>Realtek RTD1619B, 4-core ARM Cortex-A55</dd></div>
+        <div><dt>CPU speed</dt><dd>1.7 GHz</dd></div>
+        <div><dt>Architecture</dt><dd>ARM 64-bit (v8.2)</dd></div>
+        <div><dt>Memory</dt><dd>1 GB DDR4 (fixed, no upgrade)</dd></div>
+        <div><dt>Drive bays</dt><dd>2 × 3.5" / 2.5" SATA</dd></div>
+        <div><dt>Max raw capacity</dt><dd>~44 TB (2 × 22 TB)</dd></div>
+        <div><dt>RAID</dt><dd>TRAID, RAID 0, RAID 1, JBOD, Single</dd></div>
+        <div><dt>File systems</dt><dd>Btrfs, ext4</dd></div>
+        <div><dt>Network</dt><dd>1 × 1GbE (2.5GbE via USB adapter)</dd></div>
+        <div><dt>USB</dt><dd>1 × USB 3.0 + 1 × USB 2.0</dd></div>
+        <div><dt>Read / write</dt><dd>~110 / 75 MB/s (1GbE limit)</dd></div>
+        <div><dt>Hardware transcoding</dt><dd>4K decode; limited Plex transcode</dd></div>
+        <div><dt>Dimensions</dt><dd>222 × 119 × 154 mm</dd></div>
+        <div><dt>Weight</dt><dd>1.3 kg</dd></div>
+        <div><dt>Noise</dt><dd>Quiet, temperature-controlled fan</dd></div>
+        <div><dt>Power</dt><dd>21.1 W access / 10.4 W idle</dd></div>
+        <div><dt>Warranty</dt><dd>2 years</dd></div>
+        <div><dt>Price</dt><dd>~$170</dd></div>
+      </dl>
+    </article>
+  </div>
+</section>
+
+<!-- ============ RECOMMENDER ============ -->
+<section class="section" id="picker">
+  <div class="sec-head reveal">
+    <span class="sec-index">09</span>
+    <h2 class="sec-title">Which one is right for you?</h2>
+    <p class="sec-lead">Tap what matters most. The winner lights up instantly.</p>
+  </div>
+
+  <div class="picker reveal">
+    <div class="picker-options" id="pickerOptions">
+      <button class="pick" data-pick="syn">I want the fastest, most powerful box</button>
+      <button class="pick" data-pick="terra">I want to spend as little as possible</button>
+      <button class="pick" data-pick="syn">I run Plex and transcode 4K video</button>
+      <button class="pick" data-pick="terra">Low power for 24/7 file storage</button>
+      <button class="pick" data-pick="syn">Best software and biggest app library</button>
+      <button class="pick" data-pick="terra">Simple backups for a couple of people</button>
+      <button class="pick" data-pick="syn">Room to grow — more RAM and users</button>
+      <button class="pick" data-pick="terra">Freedom to use any hard drive brand</button>
+    </div>
+
+    <div class="picker-result" id="pickerResult">
+      <div class="result-inner">
+        <div class="result-meter">
+          <div class="meter-bar syn" id="meterSyn"><span>Synology</span><b>0</b></div>
+          <div class="meter-bar terra" id="meterTerra"><span>TerraMaster</span><b>0</b></div>
+        </div>
+        <p class="result-text" id="resultText">Pick one or more priorities above to see your match.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ VERDICT ============ -->
+<section class="section verdict-sec" id="verdict">
+  <div class="sec-head reveal">
+    <span class="sec-index">10</span>
+    <h2 class="sec-title">The verdict</h2>
+  </div>
+
+  <div class="verdict-grid">
+    <article class="verdict-card win reveal">
+      <div class="ribbon">Best overall</div>
+      <h3 class="grad-syn">Synology DS225+</h3>
+      <p>If your budget can stretch, the DS225+ is the smarter long-term buy. The Intel processor, faster 2.5GbE networking, expandable memory and the excellent DSM software make it powerful today and futureproof for years. It is the pick for media servers, busy households, and anyone who wants the most capable two-bay NAS.</p>
+    </article>
+    <article class="verdict-card value reveal">
+      <div class="ribbon alt">Best value</div>
+      <h3 class="grad-terra">TerraMaster F2-212</h3>
+      <p>At roughly half the price, the F2-212 is outstanding value. For backing up devices, storing files, and light media streaming, it does the job quietly and cheaply — and it lets you use any drive you like. If you want a reliable, no-fuss vault without paying for power you may never use, this is the one.</p>
+    </article>
+  </div>
+
+  <div class="bottom-line reveal">
+    <h3>The bottom line</h3>
+    <p>You are not really choosing between good and bad — you are choosing between <em>premium and practical</em>. Pay more for the Synology if you want speed, software and growing room. Save your money with the TerraMaster if you mainly need a dependable place to keep your files. Both will serve you well; the right answer is simply the one that fits how you actually use it.</p>
+  </div>
+</section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="footer">
+  <div class="footer-inner">
+    <p class="footer-title">DS225+ vs F2-212 — NAS Showdown Report</p>
+    <p class="footer-by">Researched, written and designed by Adam · 2026</p>
+    <details class="sources">
+      <summary>Sources &amp; references</summary>
+      <ul>
+        <li><a href="https://www.synology.com/en-us/products/DS225+" target="_blank" rel="noopener">Synology — DS225+ official product page</a></li>
+        <li><a href="https://global.download.synology.com/download/Document/Hardware/DataSheet/DiskStation/25-year/DS225+/enu/Synology_DS225+_Data_Sheet_enu.pdf" target="_blank" rel="noopener">Synology — DS225+ official datasheet (PDF)</a></li>
+        <li><a href="https://nascompares.com/2025/08/04/synology-ds225-nas-review/" target="_blank" rel="noopener">NAS Compares — DS225+ review</a></li>
+        <li><a href="https://nascompares.com/guide/synology-2025-nas-series-3rd-party-drive-compatibility-what-works-what-doesnt-right-now/" target="_blank" rel="noopener">NAS Compares — 2025 drive compatibility guide</a></li>
+        <li><a href="https://mightygadget.com/terramaster-f2-212-nas-review/" target="_blank" rel="noopener">Mighty Gadget — TerraMaster F2-212 review</a></li>
+        <li><a href="https://mariushosting.com/terramaster-f2-212-nas-review/" target="_blank" rel="noopener">Marius Hosting — TerraMaster F2-212 review</a></li>
+        <li><a href="https://hothardware.com/reviews/terramaster-f2-212-nas-review" target="_blank" rel="noopener">HotHardware — TerraMaster F2-212 review</a></li>
+      </ul>
+    </details>
+    <p class="footer-disc">Figures reflect manufacturer specifications and independent reviews available at the time of writing. Real-world results vary with drives, network and configuration.</p>
+  </div>
+</footer>
+
+<a href="#hero" class="to-top" id="toTop" aria-label="Back to top">↑</a>
+
+<script src="script.js"></script>
+</body>
+</html>

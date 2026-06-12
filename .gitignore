@@ -1,0 +1,11 @@
+# Local Netlify folder
+.netlify
+brand-comparison/.netlify
+
+# Local tooling / editor config
+.claude/
+
+# OS noise
+Thumbs.db
+desktop.ini
+.DS_Store
